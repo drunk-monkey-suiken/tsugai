@@ -11,12 +11,12 @@ Tsugai（番）は、キーボード操作を中心にした2画面ファイラ�
 
 最新版は GitHub の [Releases](https://github.com/drunk-monkey-suiken/tsugai/releases) からダウンロードしてください。
 
-最新版は **v0.9.3** です。環境に合わせて以下を選びます。
+最新版は **v0.9.4** です。環境に合わせて以下を選びます。
 
-- [Windows x64 版をダウンロード](https://github.com/drunk-monkey-suiken/tsugai/releases/download/v0.9.3/Tsugai-v0.9.3-win-x64.zip)
-- [macOS Universal 版をダウンロード](https://github.com/drunk-monkey-suiken/tsugai/releases/download/v0.9.3/Tsugai-v0.9.3-macOS-universal.zip)
+- [Windows x64 版をダウンロード](https://github.com/drunk-monkey-suiken/tsugai/releases/download/v0.9.4/Tsugai-v0.9.4-win-x64.zip)
+- [macOS Universal 版をダウンロード](https://github.com/drunk-monkey-suiken/tsugai/releases/download/v0.9.4/Tsugai-v0.9.4-macOS-universal.zip)
 
-ZIP を展開して実行してください。[変更点・SHA-256](https://github.com/drunk-monkey-suiken/tsugai/releases/tag/v0.9.3) はリリースページで確認できます。
+ZIP を展開して実行してください。[変更点・SHA-256](https://github.com/drunk-monkey-suiken/tsugai/releases/tag/v0.9.4) はリリースページで確認できます。
 
 ## 動作環境
 
